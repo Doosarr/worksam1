@@ -1,0 +1,20 @@
+# ملفات Flutter
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+ios/.generated/
+android/.gradle/
+
+# ملفات النظام
+.DS_Store
+Thumbs.db
+
+# ملفات البيئة
+.env
+
+# ملفات IDE
+.vscode/
+.idea/
+*.iml
